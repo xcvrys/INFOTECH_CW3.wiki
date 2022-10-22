@@ -8,12 +8,6 @@
 | :---:                                | :---:                                | :---:                                        |
 | [LINK](https://github.com/xcvrys)    | [LINK](https://github.com/jgryko5)   | [LINK](https://www.instagram.com/akiroo_._/) |
 
-### PROBLEM:
-
-**(48H)**
-""Application to facilitate the use of the Internet/other applications by people with disabilities.""
-
-
 
 
 
