@@ -11,7 +11,7 @@
 ### PROBLEM:
 
 **(48H)**
-"Make a desktop/**web**/mobile application that is a **teaching** aid and/or adds **variety** to the presentation of topics in the selected subject."
+""Application to facilitate the use of the Internet/other applications by people with disabilities.""
 
 
 ### [PROJECT](https://github.com/xcvrys/INFOTECH-CW--2/releases/tag/INFOTECH-CW-%232)
