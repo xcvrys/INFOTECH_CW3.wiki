@@ -31,5 +31,3 @@ After pressing the create your own button on the home page, the user will be red
 * by pressing the Back button, the last word in the sentence is deleted.
 
 * after pressing the Static sentences button, it will return to the home page.
-
-You know what? We would like to wish **You** a **good day**❤️
