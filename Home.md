@@ -14,7 +14,6 @@
 ""Application to facilitate the use of the Internet/other applications by people with disabilities.""
 
 
-### [PROJECT](https://github.com/xcvrys/INFOTECH-CW--2/releases/tag/INFOTECH-CW-%232)
 
 
 
