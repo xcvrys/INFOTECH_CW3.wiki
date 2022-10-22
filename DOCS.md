@@ -11,7 +11,7 @@ System was created to help people with disabilities with everyday life. It helps
 # 2. Cross section.
 System was created to help people with disabilities to simplify their lives today. Some of them have difficulty communicating. With our app, all you have to do is use a few buttons and a sentence is formed, ready to be read.
 
-# 2.1 Installation.
+# 2.1 [Installation.](https://github.com/xcvrys/INFOTECH_CW3/releases)
 
 # 2.2 Welcome screen.
 When System is opened, the welcome screen is displayed. Along with a start button in the middle which, when pressed, will redirect you to the home screen.
