@@ -1,6 +1,6 @@
 <img src="https://www.infotech.edu.pl/img/technikum_infotech_logo.svg" width="30%"> <br>
 
-## INFOTECH school project for Code Week #2
+## INFOTECH school project for Code Week #3
 
 ### Contributors:
 
